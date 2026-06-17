@@ -1,0 +1,134 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power Gym Center</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)),
+            url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            color: white;
+        }
+
+        header{
+            text-align:center;
+            padding:30px;
+            background:rgba(0,0,0,0.5);
+        }
+
+        header h1{
+            font-size:3rem;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+            padding:30px;
+        }
+
+        .gym-list{
+            display:grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:rgba(255,255,255,0.15);
+            backdrop-filter: blur(5px);
+            border-radius:15px;
+            overflow:hidden;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:scale(1.05);
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .card-content{
+            padding:15px;
+        }
+
+        .card-content h3{
+            margin-bottom:10px;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            margin-top:20px;
+            background:rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🏋️ Power Gym Center</h1>
+    <p>Bangun tubuh sehat dan kuat bersama kami</p>
+</header>
+
+<div class="container">
+    <h2>Daftar Fasilitas Gym</h2>
+    <br>
+
+    <div class="gym-list">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800" alt="">
+            <div class="card-content">
+                <h3>Fitness Area</h3>
+                <p>Peralatan lengkap untuk latihan otot dan kardio.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800" alt="">
+            <div class="card-content">
+                <h3>Personal Trainer</h3>
+                <p>Pendamping profesional untuk mencapai target Anda.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=800" alt="">
+            <div class="card-content">
+                <h3>Cardio Zone</h3>
+                <p>Treadmill, sepeda statis, dan berbagai alat kardio.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800" alt="">
+            <div class="card-content">
+                <h3>Yoga Class</h3>
+                <p>Kelas yoga untuk kebugaran dan relaksasi tubuh.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Power Gym Center | Stay Strong 💪</p>
+</footer>
+
+</body>
+</html>
